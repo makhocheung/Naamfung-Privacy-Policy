@@ -10,7 +10,9 @@ The app needs your permission to read and write your photo library so you can pi
 
 You can turn this off anytime in Settings → Privacy & Security → Photos. If you grant access to Selected Photos, the app can only see the photos you choose.
 
-Detection and covering happen on your device, offline. The app does not upload photos to any server. The original in your library is not modified or deleted; saving adds a new redacted photo. If iCloud Photos is on, that new photo may sync with the system. Photos leave the device only when you choose to share them.
+Detection and redaction happen offline on your device. The app does not upload photos to any server. It shares a redacted photo only when you choose to share it, and only with the recipients you select.
+
+“Save” adds a redacted copy to your library and keeps the original. “Save and Delete Original” saves the copy and asks the system to delete the original. If iCloud Photos is on, additions and deletions sync to your other devices that use the same library.
 
 ## 3. Data on this device
 
